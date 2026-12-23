@@ -252,3 +252,34 @@ button { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+
+/* Página 404 */
+.error-page {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: min(720px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 70px 0;
+}
+.error-page .brand { margin-bottom: 70px; }
+.error-code {
+  margin: 0 0 10px;
+  color: #a0a0a0;
+  font: 500 clamp(76px, 16vw, 150px)/.95 var(--display);
+  letter-spacing: -10px;
+}
+.error-page h1 {
+  max-width: 600px;
+  margin: 0 0 15px;
+  font: 700 clamp(32px, 5vw, 52px)/1.1 var(--display);
+  letter-spacing: -2px;
+}
+.error-copy { margin: 0 0 28px; color: #777; font-size: 13px; line-height: 1.8; }
+@media (max-width: 640px) {
+  .error-page .brand { margin-bottom: 52px; }
+  .error-code { letter-spacing: -6px; }
+}
