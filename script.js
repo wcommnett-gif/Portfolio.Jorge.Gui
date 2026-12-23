@@ -16,9 +16,7 @@
       nav.classList.toggle("is-open", !isOpen);
     });
 
-    nav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", closeMenu);
-    });
+    nav.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
 
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
@@ -31,26 +29,6 @@
       if (window.innerWidth > 640) closeMenu();
     });
   }
-
-  const filterButtons = document.querySelectorAll(".filter-button");
-  const projectCards = document.querySelectorAll(".project-card");
-
-  filterButtons.forEach((button) => {
-    button.addEventListener("click", () => {
-      const filter = button.dataset.filter;
-
-      filterButtons.forEach((item) => {
-        const selected = item === button;
-        item.classList.toggle("is-active", selected);
-        item.setAttribute("aria-pressed", String(selected));
-      });
-
-      projectCards.forEach((card) => {
-        const visible = filter === "all" || card.dataset.category === filter;
-        card.classList.toggle("is-hidden", !visible);
-      });
-    });
-  });
 
   const year = document.querySelector("#year");
   if (year) year.textContent = String(new Date().getFullYear());

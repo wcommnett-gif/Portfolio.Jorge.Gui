@@ -1,15 +1,23 @@
-# Jorge Guilherme — Portfólio
+# Jorge Guilherme — Apresentação pessoal
 
-Portfólio profissional em português (Brasil), com identidade visual editorial em branco e apresentação de três frentes: mercado financeiro, gestão operacional e tecnologia/automação.
+Site pessoal e profissional de Jorge Guilherme. O foco é apresentar a pessoa, sua trajetória, seus interesses, seus valores e sua forma de trabalhar.
 
-## Conteúdo
+## Direção editorial
 
-- Perfil e posicionamento profissional.
-- Mercado financeiro: B3 (WIN/WDO), Forex, XAUUSD e automação multi-conta.
-- Gestão operacional: controle de caixa, CMV, estoque, fichas técnicas e rotinas de equipe.
-- Projetos digitais: iniciativa Bolsa Vagas Águas Lindas.
-- Ferramentas e métodos organizados por área.
-- Página 404, metadados básicos, ícone SVG e navegação responsiva.
+- Apresentação pessoal em primeiro plano.
+- Texto em primeira pessoa, claro e direto.
+- Identidade visual branca, minimalista e responsiva.
+- Áreas de interesse apresentadas sem transformar o site em uma lista de ferramentas ou operações.
+- Contato por meio do perfil público do GitHub.
+
+## Seções
+
+- Início: apresentação e posicionamento pessoal.
+- Sobre mim: trajetória, motivação e maneira de pensar.
+- Interesses: negócios e gestão, mercado e análise, tecnologia e inovação.
+- O que valorizo: responsabilidade, curiosidade, disciplina e colaboração.
+- Minha forma de agir: escutar, analisar, agir e aprender.
+- Contato: conexão profissional.
 
 ## Estrutura
 
@@ -37,18 +45,12 @@ Acesse http://localhost:8000.
 
 ## Publicação
 
-O workflow em `.github/workflows/deploy.yml` publica a raiz do repositório no GitHub Pages a cada push na branch `main`. Também pode ser executado manualmente em **Actions**.
+O workflow em `.github/workflows/deploy.yml` valida a estrutura básica do site e publica o conteúdo no GitHub Pages a cada push na branch `main`.
 
 Site: https://wcommnett-gif.github.io/Portfolio.Jorge.Gui/
 
 Execuções: https://github.com/wcommnett-gif/Portfolio.Jorge.Gui/actions
 
-## Privacidade e transparência
+## Privacidade
 
-O conteúdo público não inclui números de contas, saldos, credenciais, endereços residenciais, nomes de integrantes da equipe ou parâmetros proprietários de estratégias. As referências a mercado financeiro descrevem ferramentas e frentes de atuação, sem publicar resultados não verificados ou prometer rentabilidade.
-
-O site é estático: não oferece login, gestão de recursos, execução de ordens, banco de dados próprio ou formulário de coleta de dados.
-
-## Atualização do conteúdo
-
-Edite `index.html` para o conteúdo, `styles.css` para o visual e `script.js` para os comportamentos. Revise as descrições para manter apenas experiências, ferramentas e escopos que possam ser apresentados publicamente.
+O site não publica dados de contas financeiras, saldos, credenciais, endereço residencial, informações privadas de terceiros ou parâmetros proprietários de estratégias. Não implementa login, coleta de dados, gestão de recursos ou execução de ordens.

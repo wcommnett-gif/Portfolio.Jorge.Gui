@@ -20,6 +20,63 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Validate portfolio structure
+        run: |
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import re
+          import sys
+
+          root = Path(".")
+          required = ["index.html", "styles.css", "script.js", "404.html", "favicon.svg"]
+          missing = [name for name in required if not (root / name).is_file()]
+          if missing:
+              raise SystemExit("Arquivos ausentes: " + ", ".join(missing))
+
+          html = (root / "index.html").read_text(encoding="utf-8")
+          css = (root / "styles.css").read_text(encoding="utf-8")
+          js = (root / "script.js").read_text(encoding="utf-8")
+
+          class Checks(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.ids = []
+                  self.anchors = []
+                  self.has_lang = False
+                  self.has_viewport = False
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == "html" and attrs.get("lang") == "pt-BR":
+                      self.has_lang = True
+                  if tag == "meta" and attrs.get("name") == "viewport":
+                      self.has_viewport = True
+                  if attrs.get("id"):
+                      self.ids.append(attrs["id"])
+                  if tag == "a" and attrs.get("href", "").startswith("#"):
+                      self.anchors.append(attrs["href"][1:])
+
+          parser = Checks()
+          parser.feed(html)
+          duplicates = sorted({item for item in parser.ids if parser.ids.count(item) > 1})
+          if duplicates:
+              raise SystemExit("IDs duplicados: " + ", ".join(duplicates))
+          missing_targets = sorted({item for item in parser.anchors if item and item not in parser.ids})
+          if missing_targets:
+              raise SystemExit("Links internos sem destino: " + ", ".join(missing_targets))
+          if not parser.has_lang or not parser.has_viewport:
+              raise SystemExit("Faltam lang pt-BR ou meta viewport.")
+          for marker in ['id="inicio"', 'id="sobre"', 'id="interesses"', 'id="valores"', 'id="contato"']:
+              if marker not in html:
+                  raise SystemExit("Seção obrigatória ausente: " + marker)
+          if "menu-toggle" not in html or "aria-label" not in html:
+              raise SystemExit("Controles de navegação sem rótulos acessíveis.")
+          if "prefers-reduced-motion" not in css:
+              raise SystemExit("CSS sem suporte a movimento reduzido.")
+          if "addEventListener" not in js:
+              raise SystemExit("Script de interação não encontrado.")
+          print("Validação estrutural concluída.")
+          PY
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload site
