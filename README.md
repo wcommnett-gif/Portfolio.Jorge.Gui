@@ -7,7 +7,7 @@ Portfólio profissional em português (Brasil), com identidade visual editorial 
 - Perfil e posicionamento profissional.
 - Mercado financeiro: B3 (WIN/WDO), Forex, XAUUSD e automação multi-conta.
 - Gestão operacional: controle de caixa, CMV, estoque, fichas técnicas e rotinas de equipe.
-- Projetos digitais: Bolsa Vagas Águas Lindas, PG Tech ADM, Trajeto Web e Eliane Fashion.
+- Projetos digitais: iniciativa Bolsa Vagas Águas Lindas.
 - Ferramentas e métodos organizados por área.
 - Página 404, metadados básicos, ícone SVG e navegação responsiva.
 
