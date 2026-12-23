@@ -1,15 +1,15 @@
 # Jorge Guilherme — Portfólio
 
-Portfólio pessoal estático em português (Brasil), com direção visual minimalista em branco, preto e tons neutros. Construído com HTML, CSS e JavaScript puro, sem dependências ou etapa de build.
+Portfólio profissional em português (Brasil), com identidade visual editorial em branco e apresentação de três frentes: mercado financeiro, gestão operacional e tecnologia/automação.
 
 ## Conteúdo
 
-- Apresentação pessoal e introdução.
-- Sobre, princípios de trabalho e abordagem.
-- Projetos PG Tech ADM, Trajeto Web e Eliane Fashion.
-- Filtros de projetos e navegação responsiva.
-- Acessibilidade básica, página 404, favicon e metadados de compartilhamento.
-- Publicação automática no GitHub Pages pelo GitHub Actions.
+- Perfil e posicionamento profissional.
+- Mercado financeiro: B3 (WIN/WDO), Forex, XAUUSD e automação multi-conta.
+- Gestão operacional: controle de caixa, CMV, estoque, fichas técnicas e rotinas de equipe.
+- Projetos digitais: Bolsa Vagas Águas Lindas, PG Tech ADM, Trajeto Web e Eliane Fashion.
+- Ferramentas e métodos organizados por área.
+- Página 404, metadados básicos, ícone SVG e navegação responsiva.
 
 ## Estrutura
 
@@ -27,7 +27,7 @@ Portfólio pessoal estático em português (Brasil), com direção visual minima
 
 ## Executar localmente
 
-Abra `index.html` ou execute na raiz:
+Abra `index.html` no navegador ou execute na raiz:
 
 ```bash
 python -m http.server 8000
@@ -37,23 +37,18 @@ Acesse http://localhost:8000.
 
 ## Publicação
 
-O workflow `.github/workflows/deploy.yml` publica o conteúdo da raiz na branch `main` a cada push e permite execução manual pela aba **Actions**.
+O workflow em `.github/workflows/deploy.yml` publica a raiz do repositório no GitHub Pages a cada push na branch `main`. Também pode ser executado manualmente em **Actions**.
 
-O endereço publicado é:
-https://wcommnett-gif.github.io/Portfolio.Jorge.Gui/
+Site: https://wcommnett-gif.github.io/Portfolio.Jorge.Gui/
 
-## Personalização
+Execuções: https://github.com/wcommnett-gif/Portfolio.Jorge.Gui/actions
 
-- Conteúdo e estrutura: `index.html`
-- Cores, tipografia e responsividade: `styles.css`
-- Menu, filtros e ano automático: `script.js`
+## Privacidade e transparência
 
-Atualize as descrições e os links dos projetos à medida que suas páginas e funcionalidades estiverem prontas.
+O conteúdo público não inclui números de contas, saldos, credenciais, endereços residenciais, nomes de integrantes da equipe ou parâmetros proprietários de estratégias. As referências a mercado financeiro descrevem ferramentas e frentes de atuação, sem publicar resultados não verificados ou prometer rentabilidade.
 
-## Segurança e privacidade
+O site é estático: não oferece login, gestão de recursos, execução de ordens, banco de dados próprio ou formulário de coleta de dados.
 
-Este é um site estático. Não possui login, banco de dados, formulários de envio ou processamento de credenciais. Não requer segredos ou chaves para ser publicado.
+## Atualização do conteúdo
 
-## Antes de divulgar
-
-Revise os textos, confirme os canais de contato e teste a experiência nos dispositivos e navegadores desejados.
+Edite `index.html` para o conteúdo, `styles.css` para o visual e `script.js` para os comportamentos. Revise as descrições para manter apenas experiências, ferramentas e escopos que possam ser apresentados publicamente.
