@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Jorge Guilherme — portfólio de projetos digitais, experiências web e ideias em desenvolvimento.">
+  <meta name="description" content="Portfólio de Jorge Guilherme. Projetos digitais, experiências web e soluções construídas com clareza e propósito.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Jorge Guilherme — Portfólio">
-  <meta property="og:description" content="Ideias bem pensadas. Experiências digitais com propósito.">
+  <meta property="og:description" content="Projetos digitais, experiências web e soluções construídas com clareza e propósito.">
+  <meta property="og:locale" content="pt_BR">
   <title>Jorge Guilherme — Portfólio</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
@@ -18,9 +19,9 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#inicio" aria-label="Jorge Guilherme — início">
+      <a class="brand" href="#inicio" aria-label="Jorge Guilherme, início">
         <span class="brand-mark">JG</span>
-        <span class="brand-name">Jorge Guilherme<span class="brand-period">.</span></span>
+        <span class="brand-name">jorge<span>.</span>gui</span>
       </a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
@@ -30,61 +31,63 @@
       <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
         <a href="#sobre">Sobre</a>
         <a href="#projetos">Projetos</a>
-        <a href="#abordagem">Abordagem</a>
+        <a href="#processo">Processo</a>
         <a class="nav-contact" href="#contato">Contato <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
 
   <main id="conteudo">
-    <section class="hero" id="inicio">
+    <section class="hero section-shell" id="inicio">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> PORTFÓLIO PESSOAL · 2026</p>
-          <h1>Ideias claras.<br><span class="hero-italic">Experiências</span> que fazem sentido.</h1>
-          <p class="hero-lead">Sou Jorge Guilherme. Gosto de transformar desafios em caminhos digitais mais simples, organizados e interessantes.</p>
+          <p class="eyebrow"><span class="status-dot"></span> PORTFÓLIO DIGITAL · 2026</p>
+          <h1>Ideias claras.<br><span class="text-gradient">Experiências melhores.</span></h1>
+          <p class="hero-lead">Sou Jorge Guilherme. Este é um espaço para apresentar projetos, explorar possibilidades e compartilhar soluções construídas a partir de tecnologia, design e visão prática.</p>
           <div class="hero-actions">
-            <a class="button button-dark" href="#projetos">Ver projetos <span aria-hidden="true">↘</span></a>
-            <a class="text-link" href="#sobre">Um pouco sobre mim <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="#projetos">Conhecer projetos <span aria-hidden="true">↘</span></a>
+            <a class="button button-quiet" href="#sobre">Sobre mim</a>
+          </div>
+          <div class="hero-meta">
+            <span class="meta-line"></span>
+            <span>Produto digital</span>
+            <span class="meta-separator">/</span>
+            <span>Experiência web</span>
+            <span class="meta-separator">/</span>
+            <span>Tecnologia</span>
           </div>
         </div>
 
-        <div class="hero-side" aria-label="Áreas de interesse: produto, web e criação">
-          <div class="hero-index"><span>JG</span><span>01 — 04</span></div>
-          <div class="hero-graphic">
-            <div class="graphic-frame frame-one"></div>
-            <div class="graphic-frame frame-two"></div>
-            <div class="graphic-cross cross-one"></div>
-            <div class="graphic-cross cross-two"></div>
-            <div class="graphic-circle"><span>J</span></div>
-            <span class="graphic-caption caption-top">PENSAR</span>
-            <span class="graphic-caption caption-bottom">FAZER / REFINAR</span>
-          </div>
-          <div class="hero-side-bottom"><span>PRODUTO DIGITAL</span><span>DESIGN & WEB</span><span>TECNOLOGIA</span></div>
+        <div class="hero-art" aria-label="Composição abstrata em preto e branco com formas geométricas conectadas" role="img">
+          <div class="art-grid"></div>
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="art-core"><span>JG</span><small>IDEIAS<br>EM MOVIMENTO</small></div>
+          <div class="float-card float-card-top"><span class="mini-icon">✳</span><span>Visão<br><strong>e intenção</strong></span></div>
+          <div class="float-card float-card-bottom"><span class="signal-bars"><i></i><i></i><i></i><i></i></span><span>Da ideia<br><strong>à entrega</strong></span></div>
+          <span class="art-caption">PENSAR · CRIAR · EVOLUIR</span>
         </div>
       </div>
-      <div class="container hero-footer">
-        <span>UM ESPAÇO PARA IDEIAS, PROJETOS E POSSIBILIDADES.</span>
-        <a href="#projetos" aria-label="Ir para projetos">SCROLL PARA EXPLORAR <span>↓</span></a>
+      <div class="container hero-bottom">
+        <span>TECNOLOGIA COM PROPÓSITO</span>
+        <a href="#sobre" class="scroll-cue">DESCUBRA MAIS <span aria-hidden="true">↓</span></a>
       </div>
     </section>
 
-    <section class="about section-pad" id="sobre">
-      <div class="container about-grid">
-        <div class="section-marker"><span>01</span><span>SOBRE</span></div>
-        <div class="about-main">
-          <h2>Curiosidade para explorar. <span>Critério para construir.</span></h2>
-          <div class="about-copy-grid">
-            <p class="about-statement">A tecnologia tem valor quando melhora a experiência de alguém.</p>
-            <div>
-              <p>É dessa ideia que parto para pensar produtos, organizar informações e desenvolver experiências digitais. Gosto de olhar para o todo: o problema, as pessoas, a linguagem e os detalhes que fazem uma solução funcionar.</p>
-              <p>Este portfólio reúne algumas das iniciativas que venho desenvolvendo e explorando. Cada projeto representa um contexto diferente, com espaço para pesquisa, construção e evolução.</p>
-            </div>
-          </div>
-          <div class="principles">
-            <article><span>01 / VISÃO</span><h3>Entender antes de fazer.</h3><p>Clareza sobre o objetivo, o contexto e o que realmente precisa ser resolvido.</p></article>
-            <article><span>02 / CUIDADO</span><h3>Detalhe também é função.</h3><p>Conteúdo, acessibilidade e consistência fazem parte da experiência.</p></article>
-            <article><span>03 / MOVIMENTO</span><h3>Construir para evoluir.</h3><p>Aprender com o uso, revisar escolhas e melhorar sem perder o propósito.</p></article>
+    <section class="intro section-pad" id="sobre">
+      <div class="container intro-grid">
+        <div>
+          <p class="eyebrow">01 / SOBRE</p>
+          <h2>Construir bem começa por <span class="muted-heading">entender o que importa.</span></h2>
+        </div>
+        <div class="intro-content">
+          <p class="intro-statement">Tecnologia, para mim, deve tornar as coisas mais simples, acessíveis e úteis.</p>
+          <p class="body-copy">Gosto de conectar necessidades reais a soluções digitais bem pensadas. Cada projeto começa com contexto e organização, ganha forma por meio de escolhas de conteúdo e interface e evolui com atenção aos detalhes, à usabilidade e à consistência.</p>
+          <div class="focus-list">
+            <div><span>01</span><strong>Estratégia e organização</strong><small>Definir objetivos, estruturar informações e priorizar o que gera valor.</small></div>
+            <div><span>02</span><strong>Design e experiência</strong><small>Criar interfaces claras, acessíveis e fáceis de navegar.</small></div>
+            <div><span>03</span><strong>Desenvolvimento e melhoria</strong><small>Transformar ideias em experiências funcionais e evolutivas.</small></div>
           </div>
         </div>
       </div>
@@ -92,118 +95,115 @@
 
     <section class="projects section-pad" id="projetos">
       <div class="container">
-        <div class="section-topline">
-          <div class="section-marker"><span>02</span><span>PROJETOS</span></div>
-          <p>TRABALHOS EM DESENVOLVIMENTO E FRENTES DE EXPLORAÇÃO</p>
-        </div>
-        <div class="projects-heading">
-          <h2>Trabalho em<br><span>perspectiva.</span></h2>
-          <p>Três contextos, diferentes desafios e uma mesma intenção: criar experiências digitais que sejam úteis, compreensíveis e bem construídas.</p>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / PROJETOS</p>
+            <h2>Trabalho em construção.<br><span class="text-gradient">Ideias em evolução.</span></h2>
+          </div>
+          <p class="section-aside">Uma seleção de iniciativas em diferentes áreas. Cada projeto representa um desafio, uma proposta e um caminho de desenvolvimento.</p>
         </div>
 
         <div class="project-filters" role="group" aria-label="Filtrar projetos">
           <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Todos <span>03</span></button>
           <button class="filter-button" type="button" data-filter="produto" aria-pressed="false">Produto digital</button>
-          <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web & marca</button>
+          <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Experiência web</button>
         </div>
 
-        <div class="project-list" id="project-grid">
-          <article class="project-card" data-category="produto">
+        <div class="project-grid" id="project-grid">
+          <article class="project-card project-pg" data-category="produto">
             <div class="project-visual visual-pg" aria-hidden="true">
-              <div class="visual-label"><span>PG TECH ADM</span><span>01 / 03</span></div>
-              <div class="pg-composition">
-                <div class="pg-window">
-                  <div class="pg-window-head"><span></span><span></span><span></span><b>VISÃO GERAL</b></div>
-                  <div class="pg-window-body">
-                    <div class="pg-rail"><i></i><i></i><i></i><i></i></div>
-                    <div class="pg-data"><small>PAINEL DE INFORMAÇÕES</small><strong>Visão de negócio</strong><div class="pg-stats"><i></i><i></i><i></i></div><div class="pg-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
-                  </div>
+              <div class="visual-topline"><span>PG TECH ADM</span><span>01 / 03</span></div>
+              <div class="dashboard-window">
+                <div class="window-bar"><i></i><i></i><i></i><span>VISÃO GERAL</span></div>
+                <div class="dashboard-body">
+                  <div class="dash-sidebar"><b></b><i></i><i></i><i></i><i></i></div>
+                  <div class="dash-content"><span class="dash-label">PAINEL DE INFORMAÇÕES</span><b class="dash-title"></b><div class="dash-cards"><i></i><i></i><i></i></div><div class="dash-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
                 </div>
-                <span class="pg-side-note">COMÉRCIO<br>· DADOS ·</span>
               </div>
+              <span class="visual-stamp">DADOS<br>ORGANIZADOS</span>
             </div>
-            <div class="project-details">
-              <div class="project-meta"><span>PRODUTO DIGITAL</span><span>01</span></div>
-              <div class="project-title-row"><h3>PG Tech ADM</h3><span class="project-arrow">↗</span></div>
-              <p>Uma iniciativa para organizar informações comerciais e referências de produtos no contexto de compras e comparação de preços entre Brasil e Paraguai.</p>
-              <div class="tag-row"><span>Organização</span><span>Comércio</span><span>Informação</span></div>
+            <div class="project-info">
+              <div class="project-kicker"><span>COMÉRCIO · INFORMAÇÃO</span><span>01</span></div>
+              <h3>PG Tech ADM</h3>
+              <p>Uma iniciativa para organizar informações comerciais, produtos e referências de preço no contexto de compras e oportunidades entre Brasil e Paraguai.</p>
+              <div class="tag-row"><span>Comércio</span><span>Dados</span><span>Organização</span></div>
             </div>
           </article>
 
-          <article class="project-card" data-category="produto">
+          <article class="project-card project-trajeto" data-category="produto">
             <div class="project-visual visual-trajeto" aria-hidden="true">
-              <div class="visual-label"><span>TRAJETO WEB</span><span>02 / 03</span></div>
+              <div class="map-label"><span class="map-pin"></span> TRAJETO / GO</div>
               <svg class="route-map" viewBox="0 0 620 360" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M-20 70L180 118L310 65L470 112L650 44M-10 245L150 196L280 240L435 185L640 250M90 -20L140 380M280 -20L250 380M490 -20L440 380M-20 155L640 155" stroke="#d8d8d4" stroke-width="2"/>
-                <path d="M96 286C154 260 185 180 270 175C346 171 348 104 430 110C482 114 489 182 548 183" stroke="#252525" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>
-                <circle cx="96" cy="286" r="10" fill="#252525"/><circle cx="548" cy="183" r="10" fill="#252525"/>
-                <circle cx="96" cy="286" r="18" stroke="#252525" stroke-opacity=".35" stroke-width="2"/><circle cx="548" cy="183" r="18" stroke="#252525" stroke-opacity=".35" stroke-width="2"/>
+                <path d="M-20 70L180 118L310 65L470 112L650 44M-10 245L150 196L280 240L435 185L640 250M90 -20L140 380M280 -20L250 380M490 -20L440 380M-20 155L640 155" stroke="#d5d5d5" stroke-width="2"/>
+                <path d="M-20 70L180 118L310 65L470 112L650 44M-10 245L150 196L280 240L435 185L640 250" stroke="#bdbdbd" stroke-width="1.5"/>
+                <path d="M96 286C154 260 185 180 270 175C346 171 348 104 430 110C482 114 489 182 548 183" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 13"/>
+                <circle cx="96" cy="286" r="9" fill="#222222"/><circle cx="548" cy="183" r="9" fill="#222222"/>
+                <circle cx="96" cy="286" r="17" stroke="#222222" stroke-opacity=".25" stroke-width="2"/><circle cx="548" cy="183" r="17" stroke="#222222" stroke-opacity=".25" stroke-width="2"/>
               </svg>
-              <div class="trajeto-stamp"><span>MAPAS & ROTAS</span><strong>GO</strong></div>
-              <div class="map-coordinates">15° 44' S<br>48° 17' W</div>
+              <div class="map-card"><small>TRAJETOS E CIDADE</small><strong>Trajeto Web</strong><span>Mobilidade e informação local</span></div>
             </div>
-            <div class="project-details">
-              <div class="project-meta"><span>PRODUTO DIGITAL</span><span>02</span></div>
-              <div class="project-title-row"><h3>Trajeto Web</h3><span class="project-arrow">↗</span></div>
-              <p>Uma proposta de experiência de mobilidade para facilitar a consulta de trajetos e a descoberta de informações locais em Águas Lindas de Goiás.</p>
-              <div class="tag-row"><span>Mobilidade</span><span>Mapas</span><span>Território</span></div>
+            <div class="project-info">
+              <div class="project-kicker"><span>MOBILIDADE · SERVIÇOS</span><span>02</span></div>
+              <h3>Trajeto Web</h3>
+              <p>Uma proposta digital para apoiar a consulta de trajetos e reunir informações locais úteis para quem circula por Águas Lindas de Goiás.</p>
+              <div class="tag-row"><span>Mobilidade</span><span>Mapas</span><span>Informação local</span></div>
             </div>
           </article>
 
-          <article class="project-card" data-category="web">
+          <article class="project-card project-fashion" data-category="web">
             <div class="project-visual visual-fashion" aria-hidden="true">
-              <div class="visual-label"><span>ELIANE FASHION</span><span>03 / 03</span></div>
-              <div class="fashion-layout">
-                <div class="fashion-line line-a"></div><div class="fashion-line line-b"></div>
-                <span class="fashion-index">EF / STUDIO</span>
-                <div class="fashion-wordmark">forma<br><em>e</em> essência</div>
-                <span class="fashion-subtitle">MODA · IDENTIDADE · PRESENÇA</span>
+              <div class="fashion-top"><span>ELIANE FASHION</span><span>03 / 03</span></div>
+              <div class="fashion-scene">
+                <div class="fashion-shape shape-one"></div><div class="fashion-shape shape-two"></div><div class="fashion-shape shape-three"></div>
+                <div class="fashion-title">FORMA<br><em>&</em> ESSÊNCIA<span>ESTILO É IDENTIDADE</span></div>
               </div>
-              <div class="fashion-bottom"><span>ESTUDO DE DIREÇÃO VISUAL</span><span>2026</span></div>
+              <div class="fashion-footer"><span>MODA / IDENTIDADE</span><span>↗</span></div>
             </div>
-            <div class="project-details">
-              <div class="project-meta"><span>WEB & MARCA</span><span>03</span></div>
-              <div class="project-title-row"><h3>Eliane Fashion</h3><span class="project-arrow">↗</span></div>
-              <p>Uma frente digital dedicada à apresentação de moda, com foco em identidade visual, curadoria de coleções e uma experiência de navegação elegante.</p>
-              <div class="tag-row"><span>Moda</span><span>Identidade</span><span>Experiência web</span></div>
+            <div class="project-info">
+              <div class="project-kicker"><span>MODA · MARCA</span><span>03</span></div>
+              <h3>Eliane Fashion</h3>
+              <p>Uma presença digital para o universo da moda, com foco em identidade visual, apresentação de coleções e uma experiência de navegação elegante.</p>
+              <div class="tag-row"><span>Moda</span><span>Identidade</span><span>Web design</span></div>
             </div>
           </article>
         </div>
-        <p class="project-disclaimer">Nota: os projetos são apresentados como frentes de trabalho e exploração. A descrição não representa, por si só, funcionalidades já entregues ou resultados comerciais validados.</p>
+        <p class="project-note">Os projetos são apresentados como iniciativas e conceitos em desenvolvimento. A descrição será atualizada conforme cada escopo e funcionalidade forem validados.</p>
       </div>
     </section>
 
-    <section class="approach section-pad" id="abordagem">
+    <section class="process section-pad" id="processo">
       <div class="container">
-        <div class="section-marker"><span>03</span><span>ABORDAGEM</span></div>
-        <div class="approach-heading"><h2>Do primeiro insight<br>ao próximo <span>passo.</span></h2><p>Um processo flexível, com etapas simples e atenção ao que cada projeto realmente precisa.</p></div>
-        <div class="approach-steps">
-          <article><span>01</span><div><h3>Contexto</h3><p>Mapear necessidades, objetivos e pessoas envolvidas.</p></div><b>↗</b></article>
-          <article><span>02</span><div><h3>Direção</h3><p>Definir prioridades, estruturar ideias e escolher um caminho.</p></div><b>↗</b></article>
-          <article><span>03</span><div><h3>Construção</h3><p>Transformar a direção escolhida em uma experiência concreta.</p></div><b>↗</b></article>
-          <article><span>04</span><div><h3>Aprendizado</h3><p>Validar o que foi feito e identificar oportunidades de melhoria.</p></div><b>↗</b></article>
+        <div class="section-heading process-heading">
+          <div><p class="eyebrow">03 / PROCESSO</p><h2>Da intenção à entrega.<br><span class="muted-heading">Com método e atenção.</span></h2></div>
+          <p class="section-aside">Um fluxo de trabalho objetivo, que mantém as decisões conectadas às necessidades do projeto e de quem vai utilizá-lo.</p>
+        </div>
+        <div class="process-grid">
+          <article class="process-step"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Compreender</h3><p>Investigar o contexto, identificar necessidades e definir o objetivo central.</p><span class="step-line"></span></article>
+          <article class="process-step"><span class="step-number">02</span><div class="step-icon">✳</div><h3>Planejar</h3><p>Organizar informações, estruturar a experiência e estabelecer prioridades.</p><span class="step-line"></span></article>
+          <article class="process-step"><span class="step-number">03</span><div class="step-icon">⌘</div><h3>Construir</h3><p>Desenvolver a solução com consistência visual, técnica e de conteúdo.</p><span class="step-line"></span></article>
+          <article class="process-step"><span class="step-number">04</span><div class="step-icon">↗</div><h3>Aprimorar</h3><p>Testar, observar o uso e evoluir a experiência de forma contínua.</p><span class="step-line"></span></article>
         </div>
       </div>
     </section>
 
     <section class="contact section-pad" id="contato">
-      <div class="container contact-inner">
-        <div class="section-marker"><span>04</span><span>CONTATO</span></div>
-        <div class="contact-copy">
-          <p class="eyebrow">NOVAS IDEIAS SÃO BEM-VINDAS</p>
-          <h2>Vamos conversar<br>sobre o que vem <span>a seguir?</span></h2>
-          <p>Projetos, colaborações ou uma troca de ideias sobre tecnologia e experiências digitais. O próximo passo pode começar com uma conversa.</p>
-          <a class="button button-dark" href="https://github.com/wcommnett-gif" target="_blank" rel="noopener noreferrer">Encontrar no GitHub <span aria-hidden="true">↗</span></a>
+      <div class="container contact-panel">
+        <div class="contact-orb orb-a"></div><div class="contact-orb orb-b"></div>
+        <div class="contact-content">
+          <p class="eyebrow">04 / CONTATO</p>
+          <h2>Vamos conversar<br><span>sobre sua próxima ideia.</span></h2>
+          <p>Estou aberto a trocar referências, conversar sobre projetos e explorar novas possibilidades no universo digital.</p>
+          <a class="button button-light" href="https://github.com/wcommnett-gif" target="_blank" rel="noopener noreferrer">Acessar meu GitHub <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="contact-signature" aria-hidden="true"><span>JG</span><i></i><small>JORGE GUILHERME<br>PORTFÓLIO DIGITAL</small></div>
+        <div class="contact-side"><span class="contact-monogram">JG</span><span class="contact-side-label">JORGE GUILHERME<br>PORTFÓLIO DIGITAL</span></div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <a class="brand footer-brand" href="#inicio"><span class="brand-mark">JG</span><span class="brand-name">Jorge Guilherme<span class="brand-period">.</span></span></a>
-      <p>Um trabalho em constante construção. <span>© <span id="year">2026</span></span></p>
+      <a class="brand footer-brand" href="#inicio"><span class="brand-mark">JG</span><span class="brand-name">jorge<span>.</span>gui</span></a>
+      <p>Design, tecnologia e intenção. <span>© <span id="year">2026</span> Jorge Guilherme.</span></p>
       <a class="back-top" href="#inicio">VOLTAR AO TOPO ↑</a>
     </div>
   </footer>
